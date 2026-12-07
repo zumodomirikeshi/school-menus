@@ -115,7 +115,7 @@ def build_days(items, year, month):
     for it in items:
         p = it.get("product") or {}
         name = (p.get("name") or "").strip()
-        if not name or flag(it.get("hidden")):
+        if not name or flag(it.get("hidden")) or "item to save menu" in name.lower():
             continue
         try:
             d = date(year, month, int(it["day"]))
