@@ -1,0 +1,22 @@
+{
+  "district_sid": "1755653018737",
+  "timezone": "America/New_York",
+  "menus": [
+    {
+      "file": "parkdale-breakfast.ics",
+      "calendar_name": "Parkdale Breakfast",
+      "school": "Parkdale",
+      "meal": "Breakfast",
+      "start": "09:00",
+      "minutes": 60
+    },
+    {
+      "file": "parkdale-lunch.ics",
+      "calendar_name": "Parkdale Lunch",
+      "school": "Parkdale",
+      "meal": "Lunch",
+      "start": "12:00",
+      "minutes": 60
+    }
+  ]
+}
