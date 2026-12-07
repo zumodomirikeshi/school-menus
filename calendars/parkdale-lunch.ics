@@ -99,15 +99,6 @@ DESCRIPTION:Nacho Grande w/ Rounds\nBlack Beans\nOranges\nDiced Pears\nChur
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:b8b79811927c7e6bd481@school-menus
-DTSTAMP:20261111T000000Z
-DTSTART;TZID=America/New_York:20261111T120000
-DTEND;TZID=America/New_York:20261111T130000
-SUMMARY:Lunch: Item To Save Menu
-DESCRIPTION:Item To Save Menu\n\nMenu subject to change.
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:0f0279abdcb46424ec1d@school-menus
 DTSTAMP:20261112T000000Z
 DTSTART;TZID=America/New_York:20261112T120000
@@ -348,15 +339,6 @@ SUMMARY:Lunch: Fajita Beef Rice Bowl
 DESCRIPTION:Fajita Beef Rice Bowl\nBlack Bean Salad\nSteamed Corn\nOranges\
  nDiced Pears\nMilk: 1%\, Skim\, Fat Free Chocolate\n\nMenu subject to chang
  e.
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:344769bf68c9b125ad6a@school-menus
-DTSTAMP:20261225T000000Z
-DTSTART;TZID=America/New_York:20261225T120000
-DTEND;TZID=America/New_York:20261225T130000
-SUMMARY:Lunch: Item To Save Menu
-DESCRIPTION:Item To Save Menu\n\nMenu subject to change.
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

@@ -97,15 +97,6 @@ DESCRIPTION:Bagel w/ Cream Cheese\nApples NY State\nApple Cherry Juice\nMil
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:843ec8c8f5d7244292a8@school-menus
-DTSTAMP:20261111T000000Z
-DTSTART;TZID=America/New_York:20261111T090000
-DTEND;TZID=America/New_York:20261111T100000
-SUMMARY:Breakfast: Item To Save Menu
-DESCRIPTION:Item To Save Menu\n\nMenu subject to change.
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:a613f62dff93c00b28ba@school-menus
 DTSTAMP:20261112T000000Z
 DTSTART;TZID=America/New_York:20261112T090000
@@ -360,15 +351,6 @@ DTEND;TZID=America/New_York:20261222T100000
 SUMMARY:Breakfast: Bagel w/ Cream Cheese
 DESCRIPTION:Bagel w/ Cream Cheese\nApples NY State\nApple Cherry Juice\nMil
  k: 1%\, Skim\, Fat Free Chocolate\n\nMenu subject to change.
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:3d2aec962730695cf6bb@school-menus
-DTSTAMP:20261225T000000Z
-DTSTART;TZID=America/New_York:20261225T090000
-DTEND;TZID=America/New_York:20261225T100000
-SUMMARY:Breakfast: Item To Save Menu
-DESCRIPTION:Item To Save Menu\n\nMenu subject to change.
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
