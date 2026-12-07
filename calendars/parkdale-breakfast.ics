@@ -1,0 +1,374 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//school-menus//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Parkdale Breakfast
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:59ad50bd1c12d9bb9b4c@school-menus
+DTSTAMP:20261102T000000Z
+DTSTART;TZID=America/New_York:20261102T090000
+DTEND;TZID=America/New_York:20261102T100000
+SUMMARY:Breakfast: Assorted Muffins w/ Toast
+DESCRIPTION:Assorted Muffins w/ Toast\nApples NY State\n100% Apple Juice\nM
+ ilk: 1%\, Skim\, Fat Free Chocolate\n\nMenu subject to change.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f4741fd4de5ea2989b86@school-menus
+DTSTAMP:20261103T000000Z
+DTSTART;TZID=America/New_York:20261103T090000
+DTEND;TZID=America/New_York:20261103T100000
+SUMMARY:Breakfast: Bagel w/ Cream Cheese
+DESCRIPTION:Bagel w/ Cream Cheese\nBagel w/ Margarine & Jelly\nApplesauce\n
+ Apple Cherry Juice\nMilk: 1%\, Skim\, Fat Free Chocolate\n\nMenu subject to
+  change.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a05fd64e9cd4580ef969@school-menus
+DTSTAMP:20261104T000000Z
+DTSTART;TZID=America/New_York:20261104T090000
+DTEND;TZID=America/New_York:20261104T100000
+SUMMARY:Breakfast: Donut w/ Icing
+DESCRIPTION:Donut w/ Icing\nOranges\nBerry Blend Juice\nMilk: 1%\, Skim\, F
+ at Free Chocolate\n\nMenu subject to change.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d6c18e62693082c9b2d7@school-menus
+DTSTAMP:20261105T000000Z
+DTSTART;TZID=America/New_York:20261105T090000
+DTEND;TZID=America/New_York:20261105T100000
+SUMMARY:Breakfast: Croissant w/ Sausage\, Egg and Cheese
+DESCRIPTION:Croissant w/ Sausage\, Egg and Cheese\nDiced Peaches in Extra L
+ ight Syrup\n100% Apple Juice\nMilk: 1%\, Skim\, Fat Free Chocolate\n\nMenu 
+ subject to change.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dd7d321eb078c881ac41@school-menus
+DTSTAMP:20261106T000000Z
+DTSTART;TZID=America/New_York:20261106T090000
+DTEND;TZID=America/New_York:20261106T100000
+SUMMARY:Breakfast: Cinnamon Cinnis Mini
+DESCRIPTION:Cinnamon Cinnis Mini\nOranges\nBerry Blend Juice\nMilk: 1%\, Sk
+ im\, Fat Free Chocolate\n\nMenu subject to change.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:40774c071756b17d49d8@school-menus
+DTSTAMP:20261109T000000Z
+DTSTART;TZID=America/New_York:20261109T090000
+DTEND;TZID=America/New_York:20261109T100000
+SUMMARY:Breakfast: Assorted Muffins w/ Toast
+DESCRIPTION:Assorted Muffins w/ Toast\nApples NY State\n100% Apple Juice\nM
+ ilk: 1%\, Skim\, Fat Free Chocolate\n\nMenu subject to change.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:53f300b481ed052bcf15@school-menus
+DTSTAMP:20261110T000000Z
+DTSTART;TZID=America/New_York:20261110T090000
+DTEND;TZID=America/New_York:20261110T100000
+SUMMARY:Breakfast: Bagel w/ Cream Cheese
+DESCRIPTION:Bagel w/ Cream Cheese\nApples NY State\nApple Cherry Juice\nMil
+ k: 1%\, Skim\, Fat Free Chocolate\n\nMenu subject to change.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:843ec8c8f5d7244292a8@school-menus
+DTSTAMP:20261111T000000Z
+DTSTART;TZID=America/New_York:20261111T090000
+DTEND;TZID=America/New_York:20261111T100000
+SUMMARY:Breakfast: Item To Save Menu
+DESCRIPTION:Item To Save Menu\n\nMenu subject to change.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a613f62dff93c00b28ba@school-menus
+DTSTAMP:20261112T000000Z
+DTSTART;TZID=America/New_York:20261112T090000
+DTEND;TZID=America/New_York:20261112T100000
+SUMMARY:Breakfast: English Muffin w/ Egg and Cheese
+DESCRIPTION:English Muffin w/ Egg and Cheese\nApplesauce\nBerry Blend Juice
+ \nMilk: 1%\, Skim\, Fat Free Chocolate\n\nMenu subject to change.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1591785b7b1b471b762@school-menus
+DTSTAMP:20261113T000000Z
+DTSTART;TZID=America/New_York:20261113T090000
+DTEND;TZID=America/New_York:20261113T100000
+SUMMARY:Breakfast: Pancakes w/ Syrup
+DESCRIPTION:Pancakes w/ Syrup\nApples NY State\n100% Apple Juice\nMilk: 1%\
+ , Skim\, Fat Free Chocolate\n\nMenu subject to change.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:199896d6456585923102@school-menus
+DTSTAMP:20261116T000000Z
+DTSTART;TZID=America/New_York:20261116T090000
+DTEND;TZID=America/New_York:20261116T100000
+SUMMARY:Breakfast: Assorted Muffins w/ Toast
+DESCRIPTION:Assorted Muffins w/ Toast\nOranges\nApple Cherry Juice\nMilk: 1
+ %\, Skim\, Fat Free Chocolate\n\nMenu subject to change.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eb50d600b556d261f2af@school-menus
+DTSTAMP:20261117T000000Z
+DTSTART;TZID=America/New_York:20261117T090000
+DTEND;TZID=America/New_York:20261117T100000
+SUMMARY:Breakfast: Plain Bagel
+DESCRIPTION:Plain Bagel\nApplesauce\nBerry Blend Juice\nMilk: 1%\, Skim\, F
+ at Free Chocolate\n\nMenu subject to change.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:57094b2d9994ba25969b@school-menus
+DTSTAMP:20261118T000000Z
+DTSTART;TZID=America/New_York:20261118T090000
+DTEND;TZID=America/New_York:20261118T100000
+SUMMARY:Breakfast: Donut Holes
+DESCRIPTION:Donut Holes\nApples NY State\n100% Apple Juice\nMilk: 1%\, Skim
+ \, Fat Free Chocolate\n\nMenu subject to change.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fcc9c401eb62b064a3e4@school-menus
+DTSTAMP:20261119T000000Z
+DTSTART;TZID=America/New_York:20261119T090000
+DTEND;TZID=America/New_York:20261119T100000
+SUMMARY:Breakfast: Breakfast Wrap w/ Ham\, Egg and Cheese
+DESCRIPTION:Breakfast Wrap w/ Ham\, Egg and Cheese\nDiced Peaches in Extra 
+ Light Syrup\nApple Cherry Juice\nMilk: 1%\, Skim\, Fat Free Chocolate\n\nMe
+ nu subject to change.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1b9caf10f7c21d867b3d@school-menus
+DTSTAMP:20261120T000000Z
+DTSTART;TZID=America/New_York:20261120T090000
+DTEND;TZID=America/New_York:20261120T100000
+SUMMARY:Breakfast: Waffles w/ Syrup
+DESCRIPTION:Waffles w/ Syrup\nApples NY State\nBerry Blend Juice\nMilk: 1%\
+ , Skim\, Fat Free Chocolate\n\nMenu subject to change.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cccb87df51d5f25df8f7@school-menus
+DTSTAMP:20261123T000000Z
+DTSTART;TZID=America/New_York:20261123T090000
+DTEND;TZID=America/New_York:20261123T100000
+SUMMARY:Breakfast: Assorted Muffins w/ Toast
+DESCRIPTION:Assorted Muffins w/ Toast\nApples NY State\n100% Apple Juice\nM
+ ilk: 1%\, Skim\, Fat Free Chocolate\n\nMenu subject to change.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c7bb4a969755bf27d903@school-menus
+DTSTAMP:20261124T000000Z
+DTSTART;TZID=America/New_York:20261124T090000
+DTEND;TZID=America/New_York:20261124T100000
+SUMMARY:Breakfast: Bagel w/ Cream Cheese
+DESCRIPTION:Bagel w/ Cream Cheese\nBagel w/ Margarine & Jelly\nApplesauce\n
+ Apple Cherry Juice\nMilk: 1%\, Skim\, Fat Free Chocolate\n\nMenu subject to
+  change.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8886fd9e7728e3f43074@school-menus
+DTSTAMP:20261130T000000Z
+DTSTART;TZID=America/New_York:20261130T090000
+DTEND;TZID=America/New_York:20261130T100000
+SUMMARY:Breakfast: Assorted Muffins w/ Toast
+DESCRIPTION:Assorted Muffins w/ Toast\nApples NY State\n100% Apple Juice\nM
+ ilk: 1%\, Skim\, Fat Free Chocolate\n\nMenu subject to change.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5d07d689df77645cd4c2@school-menus
+DTSTAMP:20261201T000000Z
+DTSTART;TZID=America/New_York:20261201T090000
+DTEND;TZID=America/New_York:20261201T100000
+SUMMARY:Breakfast: Bagel w/ Cream Cheese
+DESCRIPTION:Bagel w/ Cream Cheese\nApples NY State\nApple Cherry Juice\nMil
+ k: 1%\, Skim\, Fat Free Chocolate\n\nMenu subject to change.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f8b0544797980395b9dd@school-menus
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=America/New_York:20261202T090000
+DTEND;TZID=America/New_York:20261202T100000
+SUMMARY:Breakfast: Cinnamon Sugar Donut
+DESCRIPTION:Cinnamon Sugar Donut\nDiced Peaches in Extra Light Syrup\n100% 
+ Apple Juice\nMilk: 1%\, Skim\, Fat Free Chocolate\n\nMenu subject to change
+ .
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9062ee8380cc571745b5@school-menus
+DTSTAMP:20261203T000000Z
+DTSTART;TZID=America/New_York:20261203T090000
+DTEND;TZID=America/New_York:20261203T100000
+SUMMARY:Breakfast: English Muffin w/ Egg and Cheese
+DESCRIPTION:English Muffin w/ Egg and Cheese\nVanilla Yogurt Parfait\nApple
+ sauce\nBerry Blend Juice\nMilk: 1%\, Skim\, Fat Free Chocolate\n\nMenu subj
+ ect to change.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f752c9640e6dd1cee932@school-menus
+DTSTAMP:20261207T000000Z
+DTSTART;TZID=America/New_York:20261207T090000
+DTEND;TZID=America/New_York:20261207T100000
+SUMMARY:Breakfast: Assorted Muffins w/ Toast
+DESCRIPTION:Assorted Muffins w/ Toast\nOranges\nApple Cherry Juice\nMilk: 1
+ %\, Skim\, Fat Free Chocolate\n\nMenu subject to change.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4ad3861e8c61dd3a30e8@school-menus
+DTSTAMP:20261208T000000Z
+DTSTART;TZID=America/New_York:20261208T090000
+DTEND;TZID=America/New_York:20261208T100000
+SUMMARY:Breakfast: Plain Bagel
+DESCRIPTION:Plain Bagel\nApplesauce\nBerry Blend Juice\nMilk: 1%\, Skim\, F
+ at Free Chocolate\n\nMenu subject to change.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cae870abbc41134e2260@school-menus
+DTSTAMP:20261209T000000Z
+DTSTART;TZID=America/New_York:20261209T090000
+DTEND;TZID=America/New_York:20261209T100000
+SUMMARY:Breakfast: Donut Holes
+DESCRIPTION:Donut Holes\nApples NY State\n100% Apple Juice\nMilk: 1%\, Skim
+ \, Fat Free Chocolate\n\nMenu subject to change.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ac8284b13845bdf650d0@school-menus
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=America/New_York:20261210T090000
+DTEND;TZID=America/New_York:20261210T100000
+SUMMARY:Breakfast: Breakfast Wrap w/ Ham\, Egg and Cheese
+DESCRIPTION:Breakfast Wrap w/ Ham\, Egg and Cheese\nDiced Peaches in Extra 
+ Light Syrup\nApple Cherry Juice\nMilk: 1%\, Skim\, Fat Free Chocolate\n\nMe
+ nu subject to change.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0dd9143304e63f5e3c40@school-menus
+DTSTAMP:20261211T000000Z
+DTSTART;TZID=America/New_York:20261211T090000
+DTEND;TZID=America/New_York:20261211T100000
+SUMMARY:Breakfast: Waffles w/ Syrup
+DESCRIPTION:Waffles w/ Syrup\nApples NY State\nBerry Blend Juice\nMilk: 1%\
+ , Skim\, Fat Free Chocolate\n\nMenu subject to change.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c69bd4cf9e5fe00f8840@school-menus
+DTSTAMP:20261214T000000Z
+DTSTART;TZID=America/New_York:20261214T090000
+DTEND;TZID=America/New_York:20261214T100000
+SUMMARY:Breakfast: Assorted Muffins w/ Toast
+DESCRIPTION:Assorted Muffins w/ Toast\nApples NY State\n100% Apple Juice\nM
+ ilk: 1%\, Skim\, Fat Free Chocolate\n\nMenu subject to change.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e231fa4aa4e7a0599aaa@school-menus
+DTSTAMP:20261215T000000Z
+DTSTART;TZID=America/New_York:20261215T090000
+DTEND;TZID=America/New_York:20261215T100000
+SUMMARY:Breakfast: Bagel w/ Cream Cheese
+DESCRIPTION:Bagel w/ Cream Cheese\nBagel w/ Margarine & Jelly\nApplesauce\n
+ Apple Cherry Juice\nMilk: 1%\, Skim\, Fat Free Chocolate\n\nMenu subject to
+  change.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c226010c1819cf98930e@school-menus
+DTSTAMP:20261216T000000Z
+DTSTART;TZID=America/New_York:20261216T090000
+DTEND;TZID=America/New_York:20261216T100000
+SUMMARY:Breakfast: Donut w/ Icing
+DESCRIPTION:Donut w/ Icing\nOranges\nBerry Blend Juice\nMilk: 1%\, Skim\, F
+ at Free Chocolate\n\nMenu subject to change.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3455c18533306b75a07c@school-menus
+DTSTAMP:20261217T000000Z
+DTSTART;TZID=America/New_York:20261217T090000
+DTEND;TZID=America/New_York:20261217T100000
+SUMMARY:Breakfast: Croissant w/ Sausage\, Egg and Cheese
+DESCRIPTION:Croissant w/ Sausage\, Egg and Cheese\nDiced Peaches in Extra L
+ ight Syrup\n100% Apple Juice\nMilk: 1%\, Skim\, Fat Free Chocolate\n\nMenu 
+ subject to change.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5ecb0e025f87bde74862@school-menus
+DTSTAMP:20261218T000000Z
+DTSTART;TZID=America/New_York:20261218T090000
+DTEND;TZID=America/New_York:20261218T100000
+SUMMARY:Breakfast: Cinnamon Cinnis Mini
+DESCRIPTION:Cinnamon Cinnis Mini\nOranges\nBerry Blend Juice\nMilk: 1%\, Sk
+ im\, Fat Free Chocolate\n\nMenu subject to change.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0b0e439c5262532f4454@school-menus
+DTSTAMP:20261221T000000Z
+DTSTART;TZID=America/New_York:20261221T090000
+DTEND;TZID=America/New_York:20261221T100000
+SUMMARY:Breakfast: Assorted Muffins w/ Toast
+DESCRIPTION:Assorted Muffins w/ Toast\nApples NY State\n100% Apple Juice\nM
+ ilk: 1%\, Skim\, Fat Free Chocolate\n\nMenu subject to change.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:79c67d1489225945145d@school-menus
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/New_York:20261222T090000
+DTEND;TZID=America/New_York:20261222T100000
+SUMMARY:Breakfast: Bagel w/ Cream Cheese
+DESCRIPTION:Bagel w/ Cream Cheese\nApples NY State\nApple Cherry Juice\nMil
+ k: 1%\, Skim\, Fat Free Chocolate\n\nMenu subject to change.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3d2aec962730695cf6bb@school-menus
+DTSTAMP:20261225T000000Z
+DTSTART;TZID=America/New_York:20261225T090000
+DTEND;TZID=America/New_York:20261225T100000
+SUMMARY:Breakfast: Item To Save Menu
+DESCRIPTION:Item To Save Menu\n\nMenu subject to change.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
