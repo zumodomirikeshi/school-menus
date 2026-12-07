@@ -1,0 +1,51 @@
+name: Update menu calendars
+
+on:
+  schedule:
+    - cron: "17 9 * * *"   # once a day, about 4-5 AM Eastern
+  workflow_dispatch:
+    inputs:
+      list_menus:
+        description: "Just list every school and menu in the district (no calendar update)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-menus
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: List district menus
+        if: ${{ inputs.list_menus }}
+        run: python fetch_menus.py --list
+
+      - name: Build calendars
+        if: ${{ !inputs.list_menus }}
+        env:
+          TZ: America/New_York
+        run: python fetch_menus.py
+
+      - name: Save changes
+        if: ${{ !inputs.list_menus }}
+        run: |
+          git add calendars
+          if git diff --cached --quiet; then
+            echo "Menus unchanged."
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Update menu calendars"
+            git push
+          fi
