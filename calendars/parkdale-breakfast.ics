@@ -353,4 +353,13 @@ DESCRIPTION:Bagel w/ Cream Cheese\nApples NY State\nApple Cherry Juice\nMil
  k: 1%\, Skim\, Fat Free Chocolate\n\nMenu subject to change.
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:8018292c53e8a62a6fca@school-menus
+DTSTAMP:20270101T000000Z
+DTSTART;TZID=America/New_York:20270101T090000
+DTEND;TZID=America/New_York:20270101T100000
+SUMMARY:Breakfast: No School
+DESCRIPTION:No School\n\nMenu subject to change.
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
