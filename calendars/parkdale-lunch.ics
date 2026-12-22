@@ -350,4 +350,199 @@ SUMMARY:Lunch: No School
 DESCRIPTION:No School\n\nMenu subject to change.
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:a2d3ca9291da342127d7@school-menus
+DTSTAMP:20270104T000000Z
+DTSTART;TZID=America/New_York:20270104T120000
+DTEND;TZID=America/New_York:20270104T130000
+SUMMARY:Lunch: French Toast Stick w/Sausage
+DESCRIPTION:French Toast Stick w/Sausage\nCarrots\nApples\nDiced Pears\nMil
+ k: 1%\, Fat Free Chocolate\, Skim\n\nMenu subject to change.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1ad4e6d5365250e96f4b@school-menus
+DTSTAMP:20270105T000000Z
+DTSTART;TZID=America/New_York:20270105T120000
+DTEND;TZID=America/New_York:20270105T130000
+SUMMARY:Lunch: Taco
+DESCRIPTION:Taco\nSteamed Corn\nBlack Beans\nOranges\nDiced Peaches\nMilk: 
+ 1%\, Fat Free Chocolate\, Skim\n\nMenu subject to change.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5fe1d95b790e9b54de2f@school-menus
+DTSTAMP:20270106T000000Z
+DTSTART;TZID=America/New_York:20270106T120000
+DTEND;TZID=America/New_York:20270106T130000
+SUMMARY:Lunch: Pasta with Meatballs
+DESCRIPTION:Pasta with Meatballs\nDinner Roll\nSteamed Broccoli\nApples\nPi
+ neapple Tidbits\nMilk: 1%\, Fat Free Chocolate\, Skim\n\nMenu subject to ch
+ ange.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5589702fd1f04c557410@school-menus
+DTSTAMP:20270107T000000Z
+DTSTART;TZID=America/New_York:20270107T120000
+DTEND;TZID=America/New_York:20270107T130000
+SUMMARY:Lunch: Cheeseburger
+DESCRIPTION:Cheeseburger\nCucumber\nCorn\nOranges\nApplesauce\nMilk: 1%\, F
+ at Free Chocolate\, Skim\n\nMenu subject to change.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:34c2b539199f0eb25f69@school-menus
+DTSTAMP:20270108T000000Z
+DTSTART;TZID=America/New_York:20270108T120000
+DTEND;TZID=America/New_York:20270108T130000
+SUMMARY:Lunch: Cheese and Pepperoni Pizza
+DESCRIPTION:Cheese and Pepperoni Pizza\nCarrot Sticks\nApples\nMandarin Ora
+ nges\nMilk: 1%\, Fat Free Chocolate\, Skim\n\nMenu subject to change.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:299727002c534b63ca5e@school-menus
+DTSTAMP:20270111T000000Z
+DTSTART;TZID=America/New_York:20270111T120000
+DTEND;TZID=America/New_York:20270111T130000
+SUMMARY:Lunch: Breaded Mozzarella Sticks W/ Dipping Sauce
+DESCRIPTION:Breaded Mozzarella Sticks W/ Dipping Sauce\nFlatbread\nSteamed 
+ Broccoli\nApples\nDiced Peaches\nMilk: 1%\, Fat Free Chocolate\, Skim\n\nMe
+ nu subject to change.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ef25a6d5f416ecc7dcdc@school-menus
+DTSTAMP:20270112T000000Z
+DTSTART;TZID=America/New_York:20270112T120000
+DTEND;TZID=America/New_York:20270112T130000
+SUMMARY:Lunch: Taco in a Bag
+DESCRIPTION:Taco in a Bag\nCorn\nOranges\nDiced Pears\nMilk: Fat Free Choco
+ late\, 1%\, Skim\n\nMenu subject to change.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c84d301ec9e230d3c01c@school-menus
+DTSTAMP:20270113T000000Z
+DTSTART;TZID=America/New_York:20270113T120000
+DTEND;TZID=America/New_York:20270113T130000
+SUMMARY:Lunch: Hot Dog on Bun
+DESCRIPTION:Hot Dog on Bun\nVegetarian Beans\nApples\nMixed Fruit\nMilk: 1%
+ \, Fat Free Chocolate\, Skim\n\nMenu subject to change.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0ac7346182db4af69439@school-menus
+DTSTAMP:20270114T000000Z
+DTSTART;TZID=America/New_York:20270114T120000
+DTEND;TZID=America/New_York:20270114T130000
+SUMMARY:Lunch: Chicken Pesto Pasta
+DESCRIPTION:Chicken Pesto Pasta\nRoasted Carrots\nOranges\nApplesauce\nMilk
+ : 1%\, Fat Free Chocolate\, Skim\n\nMenu subject to change.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a4b61d2f7ccba0aa6521@school-menus
+DTSTAMP:20270115T000000Z
+DTSTART;TZID=America/New_York:20270115T120000
+DTEND;TZID=America/New_York:20270115T130000
+SUMMARY:Lunch: Cheese Pizza
+DESCRIPTION:Cheese Pizza\nBaked Beans\nApples\nDiced Peaches\nMilk: 1%\, Fa
+ t Free Chocolate\, Skim\n\nMenu subject to change.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5c507858f0032ca915a2@school-menus
+DTSTAMP:20270119T000000Z
+DTSTART;TZID=America/New_York:20270119T120000
+DTEND;TZID=America/New_York:20270119T130000
+SUMMARY:Lunch: Nacho Grande w/ Rounds
+DESCRIPTION:Nacho Grande w/ Rounds\nSteamed Corn\nOranges\nMixed Fruit\nMil
+ k: 1%\, Fat Free Chocolate\, Skim\n\nMenu subject to change.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:697c7c24aa326fbba343@school-menus
+DTSTAMP:20270120T000000Z
+DTSTART;TZID=America/New_York:20270120T120000
+DTEND;TZID=America/New_York:20270120T130000
+SUMMARY:Lunch: Chicken Patty on a Bun
+DESCRIPTION:Chicken Patty on a Bun\nRoasted Broccoli\nApples\nMandarin Oran
+ ges\nMilk: 1%\, Fat Free Chocolate\, Skim\n\nMenu subject to change.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:644a4d9571eb6f382d79@school-menus
+DTSTAMP:20270121T000000Z
+DTSTART;TZID=America/New_York:20270121T120000
+DTEND;TZID=America/New_York:20270121T130000
+SUMMARY:Lunch: Mac 'N' Cheese
+DESCRIPTION:Mac 'N' Cheese\nBBQ Baked Beans\nOranges\nDiced Pears\nMilk: 1%
+ \, Skim\, Fat Free Chocolate\n\nMenu subject to change.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:be7dbb0fd8108476def9@school-menus
+DTSTAMP:20270122T000000Z
+DTSTART;TZID=America/New_York:20270122T120000
+DTEND;TZID=America/New_York:20270122T130000
+SUMMARY:Lunch: Cheese and Pepperoni Pizza
+DESCRIPTION:Cheese and Pepperoni Pizza\nRoasted Carrots\nApples NY State\nP
+ ineapple Tidbits\nMilk: 1%\, Fat Free Chocolate\, Skim\n\nMenu subject to c
+ hange.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:827254bd57efccc5d6c4@school-menus
+DTSTAMP:20270125T000000Z
+DTSTART;TZID=America/New_York:20270125T120000
+DTEND;TZID=America/New_York:20270125T130000
+SUMMARY:Lunch: Mozz Sticks & Chicken Tenders Combo Basket
+DESCRIPTION:Mozz Sticks & Chicken Tenders Combo Basket\nRoasted Carrots\nAp
+ ples NY State\nDiced Peaches\nMilk: 1%\, Fat Free Chocolate\, Skim\n\nMenu 
+ subject to change.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:83361997ae8e32057c96@school-menus
+DTSTAMP:20270126T000000Z
+DTSTART;TZID=America/New_York:20270126T120000
+DTEND;TZID=America/New_York:20270126T130000
+SUMMARY:Lunch: Taco
+DESCRIPTION:Taco\nSteamed Corn\nOranges\nDiced Pears\nMilk: 1%\, Skim\, Fat
+  Free Chocolate\n\nMenu subject to change.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0efa6da11e75144116c5@school-menus
+DTSTAMP:20270127T000000Z
+DTSTART;TZID=America/New_York:20270127T120000
+DTEND;TZID=America/New_York:20270127T130000
+SUMMARY:Lunch: Popcorn Chicken Bowl
+DESCRIPTION:Popcorn Chicken Bowl\nRoasted Broccoli\nApples NY State\nFruit 
+ Cocktail\nMilk: 1%\, Fat Free Chocolate\, Skim\n\nMenu subject to change.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:51543da7cd51e19a02a1@school-menus
+DTSTAMP:20270128T000000Z
+DTSTART;TZID=America/New_York:20270128T120000
+DTEND;TZID=America/New_York:20270128T130000
+SUMMARY:Lunch: Pasta with Meatballs
+DESCRIPTION:Pasta with Meatballs\nCarrot Sticks\nOranges\nDiced Pears\nMilk
+ : 1%\, Skim\, Fat Free Chocolate\n\nMenu subject to change.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0e37f4fb407fdb7a6a4b@school-menus
+DTSTAMP:20270129T000000Z
+DTSTART;TZID=America/New_York:20270129T120000
+DTEND;TZID=America/New_York:20270129T130000
+SUMMARY:Lunch: Cheese Pizza
+DESCRIPTION:Cheese Pizza\nCheese and Pepperoni Pizza\nBBQ Baked Beans\nAppl
+ es NY State\nMixed Fruit\nMilk: 1%\, Fat Free Chocolate\, Skim\n\nMenu subj
+ ect to change.
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
